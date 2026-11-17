@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-11-17T23:27:52.709988+00:00",
+  "league_id": "1314710193413554176",
+  "post_key": "2026-week-10",
+  "previous_rank_by_roster_id": {
+    "1": 1,
+    "10": 5,
+    "2": 6,
+    "3": 3,
+    "4": 4,
+    "5": 9,
+    "6": 7,
+    "7": 10,
+    "8": 2,
+    "9": 8
+  },
+  "publication": "editorial",
+  "rank_by_roster_id": {
+    "1": 1,
+    "10": 3,
+    "2": 4,
+    "3": 6,
+    "4": 5,
+    "5": 8,
+    "6": 9,
+    "7": 10,
+    "8": 2,
+    "9": 7
+  },
+  "ranking_week": 11,
+  "schema_version": 1,
+  "season": 2026,
+  "teams": [
+    {
+      "movement": 0,
+      "previous_rank": 1,
+      "rank": 1,
+      "roster_id": 1,
+      "score": 91.7,
+      "team": "Wookie of the Year"
+    },
+    {
+      "movement": 0,
+      "previous_rank": 2,
+      "rank": 2,
+      "roster_id": 8,
+      "score": 81.9,
+      "team": "Turd Ferguson"
+    },
+    {
+      "movement": 2,
+      "previous_rank": 5,
+      "rank": 3,
+      "roster_id": 10,
+      "score": 63.2,
+      "team": "tec3984740"
+    },
+    {
+      "movement": 2,
+      "previous_rank": 6,
+      "rank": 4,
+      "roster_id": 2,
+      "score": 60.8,
+      "team": "Thats what cheese said"
+    },
+    {
+      "movement": -1,
+      "previous_rank": 4,
+      "rank": 5,
+      "roster_id": 4,
+      "score": 59.7,
+      "team": "Rhinestone Cowboy"
+    },
+    {
+      "movement": -3,
+      "previous_rank": 3,
+      "rank": 6,
+      "roster_id": 3,
+      "score": 53.5,
+      "team": "Ope I Did it Again"
+    },
+    {
+      "movement": 1,
+      "previous_rank": 8,
+      "rank": 7,
+      "roster_id": 9,
+      "score": 36.5,
+      "team": "ShawnCarter81"
+    },
+    {
+      "movement": 1,
+      "previous_rank": 9,
+      "rank": 8,
+      "roster_id": 5,
+      "score": 30.9,
+      "team": "BestLilfantasyTeamInTX"
+    },
+    {
+      "movement": -2,
+      "previous_rank": 7,
+      "rank": 9,
+      "roster_id": 6,
+      "score": 21.9,
+      "team": "Steel Magnolias"
+    },
+    {
+      "movement": 0,
+      "previous_rank": 10,
+      "rank": 10,
+      "roster_id": 7,
+      "score": 0.0,
+      "team": "De'Vont Stop Believin"
+    }
+  ]
+}
