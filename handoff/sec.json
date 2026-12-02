@@ -7,15 +7,15 @@
   "official_power_rankings": [
     {
       "components": {
-        "defense_percentile": 26.7,
-        "defense_points": 1.33,
-        "market_percentile": 91.7,
-        "market_points": 11.46,
+        "defense_percentile": 33.3,
+        "defense_points": 1.67,
+        "market_percentile": 93.3,
+        "market_points": 11.67,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 100.0,
         "ros_scoring_points": 7.5,
-        "season_results_percentile": 98.3,
-        "season_results_points": 73.75,
+        "season_results_percentile": 100.0,
+        "season_results_points": 75.0,
         "weights": {
           "defense": 0.05,
           "market": 0.125,
@@ -27,18 +27,18 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 13,
-      "score": 94.0,
+      "score": 95.8,
       "team": "Mississippi State"
     },
     {
       "components": {
         "defense_percentile": 60.0,
         "defense_points": 3.0,
-        "market_percentile": 78.3,
-        "market_points": 9.79,
+        "market_percentile": 76.7,
+        "market_points": 9.58,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 5.0,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 5.5,
         "season_results_percentile": 89.2,
         "season_results_points": 66.88,
         "weights": {
@@ -48,19 +48,44 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 3,
+      "movement": 0,
+      "previous_rank": 2,
       "rank": 2,
       "roster_id": 5,
-      "score": 84.7,
+      "score": 85.0,
       "team": "Georgia Bulldogs"
     },
     {
       "components": {
-        "defense_percentile": 33.3,
-        "defense_points": 1.67,
-        "market_percentile": 61.7,
-        "market_points": 7.71,
+        "defense_percentile": 26.7,
+        "defense_points": 1.33,
+        "market_percentile": 75.0,
+        "market_points": 9.38,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 93.3,
+        "ros_scoring_points": 7.0,
+        "season_results_percentile": 83.3,
+        "season_results_points": 62.5,
+        "weights": {
+          "defense": 0.05,
+          "market": 0.125,
+          "ros_scoring": 0.075,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 4,
+      "rank": 3,
+      "roster_id": 2,
+      "score": 80.2,
+      "team": "Florida Gators"
+    },
+    {
+      "components": {
+        "defense_percentile": 13.3,
+        "defense_points": 0.67,
+        "market_percentile": 58.3,
+        "market_points": 7.29,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 86.7,
         "ros_scoring_points": 6.5,
@@ -74,23 +99,23 @@
         }
       },
       "movement": -1,
-      "previous_rank": 2,
-      "rank": 3,
+      "previous_rank": 3,
+      "rank": 4,
       "roster_id": 6,
-      "score": 81.5,
+      "score": 80.1,
       "team": "Tennessee Volunteers"
     },
     {
       "components": {
-        "defense_percentile": 13.3,
-        "defense_points": 0.67,
+        "defense_percentile": 100.0,
+        "defense_points": 5.0,
         "market_percentile": 75.0,
         "market_points": 9.38,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 93.3,
-        "ros_scoring_points": 7.0,
-        "season_results_percentile": 82.5,
-        "season_results_points": 61.88,
+        "ros_scoring_percentile": 46.7,
+        "ros_scoring_points": 3.5,
+        "season_results_percentile": 66.7,
+        "season_results_points": 50.0,
         "weights": {
           "defense": 0.05,
           "market": 0.125,
@@ -99,46 +124,21 @@
         }
       },
       "movement": 0,
-      "previous_rank": 4,
-      "rank": 4,
-      "roster_id": 2,
-      "score": 78.9,
-      "team": "Florida Gators"
+      "previous_rank": 5,
+      "rank": 5,
+      "roster_id": 14,
+      "score": 67.9,
+      "team": "Arkansas Razorbacks"
     },
     {
       "components": {
         "defense_percentile": 66.7,
         "defense_points": 3.33,
-        "market_percentile": 73.3,
-        "market_points": 9.17,
+        "market_percentile": 60.0,
+        "market_points": 7.5,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 60.0,
         "ros_scoring_points": 4.5,
-        "season_results_percentile": 69.2,
-        "season_results_points": 51.88,
-        "weights": {
-          "defense": 0.05,
-          "market": 0.125,
-          "ros_scoring": 0.075,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 6,
-      "rank": 5,
-      "roster_id": 14,
-      "score": 68.9,
-      "team": "Arkansas Razorbacks"
-    },
-    {
-      "components": {
-        "defense_percentile": 93.3,
-        "defense_points": 4.67,
-        "market_percentile": 55.0,
-        "market_points": 6.88,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 3.0,
         "season_results_percentile": 63.3,
         "season_results_points": 47.5,
         "weights": {
@@ -148,22 +148,22 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 5,
+      "movement": 1,
+      "previous_rank": 7,
       "rank": 6,
-      "roster_id": 15,
-      "score": 62.0,
-      "team": "Alabama Crimson Tide"
+      "roster_id": 12,
+      "score": 62.8,
+      "team": "Oklahoma Sooners"
     },
     {
       "components": {
-        "defense_percentile": 80.0,
-        "defense_points": 4.0,
-        "market_percentile": 61.7,
-        "market_points": 7.71,
+        "defense_percentile": 93.3,
+        "defense_points": 4.67,
+        "market_percentile": 60.0,
+        "market_points": 7.5,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 80.0,
-        "ros_scoring_points": 6.0,
+        "ros_scoring_percentile": 53.3,
+        "ros_scoring_points": 4.0,
         "season_results_percentile": 58.3,
         "season_results_points": 43.75,
         "weights": {
@@ -173,24 +173,124 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 8,
+      "movement": -1,
+      "previous_rank": 6,
       "rank": 7,
-      "roster_id": 12,
-      "score": 61.5,
-      "team": "Oklahoma Sooners"
+      "roster_id": 15,
+      "score": 59.9,
+      "team": "Alabama Crimson Tide"
+    },
+    {
+      "components": {
+        "defense_percentile": 53.3,
+        "defense_points": 2.67,
+        "market_percentile": 41.7,
+        "market_points": 5.21,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 80.0,
+        "ros_scoring_points": 6.0,
+        "season_results_percentile": 49.2,
+        "season_results_points": 36.88,
+        "weights": {
+          "defense": 0.05,
+          "market": 0.125,
+          "ros_scoring": 0.075,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 9,
+      "rank": 8,
+      "roster_id": 10,
+      "score": 50.8,
+      "team": "Auburn Tigers"
+    },
+    {
+      "components": {
+        "defense_percentile": 86.7,
+        "defense_points": 4.33,
+        "market_percentile": 8.3,
+        "market_points": 1.04,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 20.0,
+        "ros_scoring_points": 1.5,
+        "season_results_percentile": 55.0,
+        "season_results_points": 41.25,
+        "weights": {
+          "defense": 0.05,
+          "market": 0.125,
+          "ros_scoring": 0.075,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 10,
+      "rank": 9,
+      "roster_id": 4,
+      "score": 48.1,
+      "team": "Lousiana State University"
     },
     {
       "components": {
         "defense_percentile": 46.7,
         "defense_points": 2.33,
+        "market_percentile": 31.7,
+        "market_points": 3.96,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 33.3,
+        "ros_scoring_points": 2.5,
+        "season_results_percentile": 47.5,
+        "season_results_points": 35.62,
+        "weights": {
+          "defense": 0.05,
+          "market": 0.125,
+          "ros_scoring": 0.075,
+          "season_results": 0.75
+        }
+      },
+      "movement": -2,
+      "previous_rank": 8,
+      "rank": 10,
+      "roster_id": 11,
+      "score": 44.4,
+      "team": "Ole Miss Rebels"
+    },
+    {
+      "components": {
+        "defense_percentile": 40.0,
+        "defense_points": 2.0,
         "market_percentile": 28.3,
         "market_points": 3.54,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 53.3,
-        "ros_scoring_points": 4.0,
-        "season_results_percentile": 56.7,
-        "season_results_points": 42.5,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 5.0,
+        "season_results_percentile": 31.7,
+        "season_results_points": 23.75,
+        "weights": {
+          "defense": 0.05,
+          "market": 0.125,
+          "ros_scoring": 0.075,
+          "season_results": 0.75
+        }
+      },
+      "movement": 1,
+      "previous_rank": 12,
+      "rank": 11,
+      "roster_id": 9,
+      "score": 34.3,
+      "team": "Texas A&M"
+    },
+    {
+      "components": {
+        "defense_percentile": 6.7,
+        "defense_points": 0.33,
+        "market_percentile": 43.3,
+        "market_points": 5.42,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 3.0,
+        "season_results_percentile": 28.3,
+        "season_results_points": 21.25,
         "weights": {
           "defense": 0.05,
           "market": 0.125,
@@ -199,118 +299,18 @@
         }
       },
       "movement": -1,
-      "previous_rank": 7,
-      "rank": 8,
-      "roster_id": 11,
-      "score": 52.4,
-      "team": "Ole Miss Rebels"
-    },
-    {
-      "components": {
-        "defense_percentile": 86.7,
-        "defense_points": 4.33,
-        "market_percentile": 43.3,
-        "market_points": 5.42,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 5.5,
-        "season_results_percentile": 45.0,
-        "season_results_points": 33.75,
-        "weights": {
-          "defense": 0.05,
-          "market": 0.125,
-          "ros_scoring": 0.075,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 9,
-      "rank": 9,
-      "roster_id": 10,
-      "score": 49.0,
-      "team": "Auburn Tigers"
-    },
-    {
-      "components": {
-        "defense_percentile": 100.0,
-        "defense_points": 5.0,
-        "market_percentile": 6.7,
-        "market_points": 0.83,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 20.0,
-        "ros_scoring_points": 1.5,
-        "season_results_percentile": 50.0,
-        "season_results_points": 37.5,
-        "weights": {
-          "defense": 0.05,
-          "market": 0.125,
-          "ros_scoring": 0.075,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 10,
-      "rank": 10,
-      "roster_id": 4,
-      "score": 44.8,
-      "team": "Lousiana State University"
-    },
-    {
-      "components": {
-        "defense_percentile": 20.0,
-        "defense_points": 1.0,
-        "market_percentile": 46.7,
-        "market_points": 5.83,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 46.7,
-        "ros_scoring_points": 3.5,
-        "season_results_percentile": 30.8,
-        "season_results_points": 23.12,
-        "weights": {
-          "defense": 0.05,
-          "market": 0.125,
-          "ros_scoring": 0.075,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
       "previous_rank": 11,
-      "rank": 11,
+      "rank": 12,
       "roster_id": 7,
-      "score": 33.5,
+      "score": 30.0,
       "team": "Texas Longhorns"
     },
     {
       "components": {
-        "defense_percentile": 40.0,
-        "defense_points": 2.0,
-        "market_percentile": 26.7,
-        "market_points": 3.33,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 33.3,
-        "ros_scoring_points": 2.5,
-        "season_results_percentile": 29.2,
-        "season_results_points": 21.88,
-        "weights": {
-          "defense": 0.05,
-          "market": 0.125,
-          "ros_scoring": 0.075,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 12,
-      "rank": 12,
-      "roster_id": 9,
-      "score": 29.7,
-      "team": "Texas A&M"
-    },
-    {
-      "components": {
-        "defense_percentile": 53.3,
-        "defense_points": 2.67,
-        "market_percentile": 43.3,
-        "market_points": 5.42,
+        "defense_percentile": 73.3,
+        "defense_points": 3.67,
+        "market_percentile": 41.7,
+        "market_points": 5.21,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 26.7,
         "ros_scoring_points": 2.0,
@@ -323,19 +323,19 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 14,
+      "movement": 0,
+      "previous_rank": 13,
       "rank": 13,
       "roster_id": 16,
-      "score": 22.0,
+      "score": 22.8,
       "team": "Missouri Tigers"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 18.3,
-        "market_points": 2.29,
+        "market_percentile": 16.7,
+        "market_points": 2.08,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 13.3,
         "ros_scoring_points": 1.0,
@@ -348,17 +348,17 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 13,
+      "movement": 0,
+      "previous_rank": 14,
       "rank": 14,
       "roster_id": 3,
-      "score": 16.4,
+      "score": 16.2,
       "team": "Vanderbilt"
     },
     {
       "components": {
-        "defense_percentile": 73.3,
-        "defense_points": 3.67,
+        "defense_percentile": 80.0,
+        "defense_points": 4.0,
         "market_percentile": 36.7,
         "market_points": 4.58,
         "record_guardrail_applied": false,
@@ -377,13 +377,13 @@
       "previous_rank": 15,
       "rank": 15,
       "roster_id": 8,
-      "score": 13.2,
+      "score": 13.6,
       "team": "Kentucky Wildcats"
     },
     {
       "components": {
-        "defense_percentile": 6.7,
-        "defense_points": 0.33,
+        "defense_percentile": 20.0,
+        "defense_points": 1.0,
         "market_percentile": 53.3,
         "market_points": 6.67,
         "record_guardrail_applied": false,
@@ -402,167 +402,167 @@
       "previous_rank": 16,
       "rank": 16,
       "roster_id": 1,
-      "score": 7.5,
+      "score": 8.2,
       "team": "South Carolina Gamecocks"
     }
   ],
   "playoff_odds": [
     {
-      "bye": 90.6,
-      "championship": 31.8,
-      "division": 90.6,
-      "final": 52.7,
-      "playoff": 93.3,
+      "bye": 93.8,
+      "championship": 32.8,
+      "division": 93.8,
+      "final": 53.8,
+      "playoff": 95.5,
       "projected_record": "13-1",
       "roster_id": 13,
       "team": "Mississippi State"
     },
     {
-      "bye": 20.5,
-      "championship": 8.4,
-      "division": 20.5,
-      "final": 22.4,
-      "playoff": 93.3,
+      "bye": 18.0,
+      "championship": 9.0,
+      "division": 18.0,
+      "final": 22.6,
+      "playoff": 95.5,
       "projected_record": "11-3",
       "roster_id": 5,
       "team": "Georgia Bulldogs"
     },
     {
-      "bye": 40.7,
-      "championship": 17.6,
-      "division": 40.7,
-      "final": 35.0,
-      "playoff": 93.3,
-      "projected_record": "11-3",
-      "roster_id": 6,
-      "team": "Tennessee Volunteers"
-    },
-    {
-      "bye": 31.7,
-      "championship": 21.3,
-      "division": 32.1,
-      "final": 38.8,
-      "playoff": 93.1,
+      "bye": 29.9,
+      "championship": 22.3,
+      "division": 29.9,
+      "final": 41.4,
+      "playoff": 95.5,
       "projected_record": "10-4",
       "roster_id": 2,
       "team": "Florida Gators"
     },
     {
-      "bye": 1.8,
-      "championship": 7.2,
-      "division": 1.3,
-      "final": 18.6,
-      "playoff": 86.8,
-      "projected_record": "10-4",
+      "bye": 47.7,
+      "championship": 19.5,
+      "division": 47.7,
+      "final": 37.1,
+      "playoff": 95.5,
+      "projected_record": "11-3",
+      "roster_id": 6,
+      "team": "Tennessee Volunteers"
+    },
+    {
+      "bye": 0.9,
+      "championship": 3.9,
+      "division": 0.9,
+      "final": 11.9,
+      "playoff": 64.5,
+      "projected_record": "9-5",
       "roster_id": 14,
       "team": "Arkansas Razorbacks"
     },
     {
-      "bye": 1.3,
-      "championship": 2.0,
-      "division": 1.3,
-      "final": 5.6,
-      "playoff": 34.0,
-      "projected_record": "8-6",
-      "roster_id": 15,
-      "team": "Alabama Crimson Tide"
-    },
-    {
-      "bye": 1.3,
-      "championship": 4.1,
-      "division": 1.3,
-      "final": 10.6,
-      "playoff": 44.4,
+      "bye": 0.9,
+      "championship": 3.7,
+      "division": 0.9,
+      "final": 10.9,
+      "playoff": 52.4,
       "projected_record": "8-6",
       "roster_id": 12,
       "team": "Oklahoma Sooners"
     },
     {
-      "bye": 1.3,
-      "championship": 1.7,
-      "division": 1.3,
-      "final": 4.2,
-      "playoff": 20.0,
+      "bye": 0.9,
+      "championship": 2.1,
+      "division": 0.9,
+      "final": 6.4,
+      "playoff": 31.9,
       "projected_record": "8-6",
-      "roster_id": 11,
-      "team": "Ole Miss Rebels"
+      "roster_id": 15,
+      "team": "Alabama Crimson Tide"
     },
     {
-      "bye": 1.3,
-      "championship": 1.1,
-      "division": 1.3,
-      "final": 2.4,
-      "playoff": 9.3,
+      "bye": 0.9,
+      "championship": 2.8,
+      "division": 0.9,
+      "final": 6.9,
+      "playoff": 24.1,
       "projected_record": "7-7",
       "roster_id": 10,
       "team": "Auburn Tigers"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.7,
-      "playoff": 8.4,
-      "projected_record": "7-7",
+      "bye": 0.9,
+      "championship": 0.6,
+      "division": 0.9,
+      "final": 2.3,
+      "playoff": 23.7,
+      "projected_record": "8-6",
       "roster_id": 4,
       "team": "Lousiana State University"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
+      "bye": 0.9,
+      "championship": 0.6,
+      "division": 0.9,
       "final": 1.3,
-      "playoff": 4.0,
-      "projected_record": "6-8",
-      "roster_id": 7,
-      "team": "Texas Longhorns"
+      "playoff": 5.2,
+      "projected_record": "7-7",
+      "roster_id": 11,
+      "team": "Ole Miss Rebels"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.3,
-      "playoff": 4.0,
-      "projected_record": "5-9",
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
+      "projected_record": "6-8",
       "roster_id": 9,
       "team": "Texas A&M"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.3,
-      "playoff": 4.0,
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
+      "projected_record": "5-9",
+      "roster_id": 7,
+      "team": "Texas Longhorns"
+    },
+    {
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
       "projected_record": "3-11",
       "roster_id": 16,
       "team": "Missouri Tigers"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.3,
-      "playoff": 4.0,
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
       "projected_record": "3-11",
       "roster_id": 3,
       "team": "Vanderbilt"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.3,
-      "playoff": 4.0,
-      "projected_record": "2-12",
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
+      "projected_record": "1-13",
       "roster_id": 8,
       "team": "Kentucky Wildcats"
     },
     {
-      "bye": 1.3,
-      "championship": 0.7,
-      "division": 1.3,
-      "final": 1.3,
-      "playoff": 4.0,
+      "bye": 0.9,
+      "championship": 0.4,
+      "division": 0.9,
+      "final": 0.9,
+      "playoff": 2.7,
       "projected_record": "1-13",
       "roster_id": 1,
       "team": "South Carolina Gamecocks"
@@ -571,15 +571,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "saturday_standard-playoff-forecast.png",
-      "generated_at": "2026-11-25T00:34:10.413082+00:00",
+      "generated_at": "2026-12-02T13:47:55.722682+00:00",
       "media_type": "image/png",
-      "sha256": "07d97f32d1bcae805fcf9b04c8fd47cf196149b125b158d56b1e90980c4bf598"
+      "sha256": "a02315cc52f2d205b67b8b9b6d0e065ad80dd686c1510eafefb5c1eb9bb04341"
     },
     "power_rankings": {
       "filename": "saturday_standard-power-rankings.png",
-      "generated_at": "2026-11-25T00:34:10.413082+00:00",
+      "generated_at": "2026-12-02T13:47:55.722682+00:00",
       "media_type": "image/png",
-      "sha256": "19c4a9819c556d602accac503f83a4e4998d636b03430533831759d5550a0fab"
+      "sha256": "c1b5917a9552c7eb2b5c41f1750b326b999608c19f3b10d742bc48c9811f2d1c"
     }
   },
   "publication_key": "saturday_standard",
@@ -591,7 +591,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-11-25T00:34:10.413082+00:00",
+    "generated_at": "2026-12-02T13:47:55.722682+00:00",
     "league_id": "1341161857683058688",
     "league_key": "sec",
     "lineup_sources": [
@@ -599,8 +599,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 12,
-    "results_through_week": 11,
+    "ranking_week": 13,
+    "results_through_week": 12,
     "season": 2026
   }
 }

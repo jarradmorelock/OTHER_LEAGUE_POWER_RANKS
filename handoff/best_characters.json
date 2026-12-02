@@ -9,8 +9,8 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 48.3,
-        "market_points": 6.04,
+        "market_percentile": 50.0,
+        "market_points": 6.25,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 100.0,
         "ros_scoring_points": 12.5,
@@ -27,20 +27,20 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 13,
-      "score": 93.5,
+      "score": 93.8,
       "team": "Earl of Lemongrab"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 66.7,
-        "market_points": 8.33,
+        "market_percentile": 65.0,
+        "market_points": 8.12,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 93.3,
         "ros_scoring_points": 11.67,
-        "season_results_percentile": 90.8,
-        "season_results_points": 68.12,
+        "season_results_percentile": 88.3,
+        "season_results_points": 66.25,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -52,20 +52,20 @@
       "previous_rank": 2,
       "rank": 2,
       "roster_id": 10,
-      "score": 88.1,
+      "score": 86.0,
       "team": "Captain Malcolm Reynolds"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 60.0,
-        "market_points": 7.5,
+        "market_percentile": 8.3,
+        "market_points": 1.04,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 73.3,
-        "ros_scoring_points": 9.17,
-        "season_results_percentile": 78.3,
-        "season_results_points": 58.75,
+        "ros_scoring_percentile": 53.3,
+        "ros_scoring_points": 6.67,
+        "season_results_percentile": 90.0,
+        "season_results_points": 67.5,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -76,71 +76,21 @@
       "movement": 1,
       "previous_rank": 4,
       "rank": 3,
-      "roster_id": 3,
-      "score": 75.4,
-      "team": "The Doctor"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 8.3,
-        "market_points": 1.04,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 60.0,
-        "ros_scoring_points": 7.5,
-        "season_results_percentile": 87.5,
-        "season_results_points": 65.62,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": -1,
-      "previous_rank": 3,
-      "rank": 4,
       "roster_id": 1,
-      "score": 74.2,
+      "score": 75.2,
       "team": "Creed Bratton"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 41.7,
-        "market_points": 5.21,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 8.33,
-        "season_results_percentile": 66.7,
-        "season_results_points": 50.0,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": 0,
-      "previous_rank": 5,
-      "rank": 5,
-      "roster_id": 15,
-      "score": 63.5,
-      "team": "Planet Vegeta"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 68.3,
-        "market_points": 8.54,
+        "market_percentile": 66.7,
+        "market_points": 8.33,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 80.0,
         "ros_scoring_points": 10.0,
-        "season_results_percentile": 59.2,
-        "season_results_points": 44.38,
+        "season_results_percentile": 71.7,
+        "season_results_points": 53.75,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -148,24 +98,24 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
+      "movement": 2,
       "previous_rank": 6,
-      "rank": 6,
+      "rank": 4,
       "roster_id": 2,
-      "score": 62.9,
+      "score": 72.1,
       "team": "JamisonT1994"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 51.7,
-        "market_points": 6.46,
+        "market_percentile": 36.7,
+        "market_points": 4.58,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 86.7,
-        "ros_scoring_points": 10.83,
-        "season_results_percentile": 60.0,
-        "season_results_points": 45.0,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 8.33,
+        "season_results_percentile": 76.7,
+        "season_results_points": 57.5,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -173,12 +123,12 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 8,
-      "rank": 7,
-      "roster_id": 7,
-      "score": 62.3,
-      "team": "Dexter Morgan"
+      "movement": 2,
+      "previous_rank": 7,
+      "rank": 5,
+      "roster_id": 15,
+      "score": 70.4,
+      "team": "Planet Vegeta"
     },
     {
       "components": {
@@ -187,8 +137,33 @@
         "market_percentile": 60.0,
         "market_points": 7.5,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 33.3,
-        "ros_scoring_points": 4.17,
+        "ros_scoring_percentile": 86.7,
+        "ros_scoring_points": 10.83,
+        "season_results_percentile": 68.3,
+        "season_results_points": 51.25,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -3,
+      "previous_rank": 3,
+      "rank": 6,
+      "roster_id": 3,
+      "score": 69.6,
+      "team": "The Doctor"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 68.3,
+        "market_points": 8.54,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 60.0,
+        "ros_scoring_points": 7.5,
         "season_results_percentile": 65.0,
         "season_results_points": 48.75,
         "weights": {
@@ -198,24 +173,24 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 7,
-      "rank": 8,
-      "roster_id": 5,
-      "score": 60.4,
-      "team": "Stay Puft Marshmallow Man"
+      "movement": 2,
+      "previous_rank": 9,
+      "rank": 7,
+      "roster_id": 8,
+      "score": 64.8,
+      "team": "Kenny Powers"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 66.7,
-        "market_points": 8.33,
+        "market_percentile": 56.7,
+        "market_points": 7.08,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 46.7,
-        "ros_scoring_points": 5.83,
-        "season_results_percentile": 50.8,
-        "season_results_points": 38.12,
+        "ros_scoring_percentile": 73.3,
+        "ros_scoring_points": 9.17,
+        "season_results_percentile": 47.5,
+        "season_results_points": 35.62,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -223,24 +198,49 @@
           "season_results": 0.75
         }
       },
-      "movement": 0,
-      "previous_rank": 9,
-      "rank": 9,
-      "roster_id": 8,
-      "score": 52.3,
-      "team": "Kenny Powers"
+      "movement": -3,
+      "previous_rank": 5,
+      "rank": 8,
+      "roster_id": 7,
+      "score": 51.9,
+      "team": "Dexter Morgan"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 65.0,
-        "market_points": 8.12,
+        "market_percentile": 60.0,
+        "market_points": 7.5,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 53.3,
-        "ros_scoring_points": 6.67,
-        "season_results_percentile": 41.7,
-        "season_results_points": 31.25,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 5.0,
+        "season_results_percentile": 49.2,
+        "season_results_points": 36.88,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": -1,
+      "previous_rank": 8,
+      "rank": 9,
+      "roster_id": 5,
+      "score": 49.4,
+      "team": "Stay Puft Marshmallow Man"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 61.7,
+        "market_points": 7.71,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 26.7,
+        "ros_scoring_points": 3.33,
+        "season_results_percentile": 43.3,
+        "season_results_points": 32.5,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -252,7 +252,7 @@
       "previous_rank": 10,
       "rank": 10,
       "roster_id": 12,
-      "score": 46.0,
+      "score": 43.5,
       "team": "Lord Farquaad"
     },
     {
@@ -284,13 +284,13 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 40.0,
-        "market_points": 5.0,
+        "market_percentile": 45.0,
+        "market_points": 5.62,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 5.0,
-        "season_results_percentile": 22.5,
-        "season_results_points": 16.88,
+        "ros_scoring_percentile": 46.7,
+        "ros_scoring_points": 5.83,
+        "season_results_percentile": 20.0,
+        "season_results_points": 15.0,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -302,20 +302,20 @@
       "previous_rank": 12,
       "rank": 12,
       "roster_id": 11,
-      "score": 26.9,
+      "score": 26.5,
       "team": "Uncle Rico"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 43.3,
-        "market_points": 5.42,
+        "market_percentile": 45.0,
+        "market_points": 5.62,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 13.3,
         "ros_scoring_points": 1.67,
-        "season_results_percentile": 20.8,
-        "season_results_points": 15.62,
+        "season_results_percentile": 18.3,
+        "season_results_points": 13.75,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -327,7 +327,7 @@
       "previous_rank": 13,
       "rank": 13,
       "roster_id": 4,
-      "score": 22.7,
+      "score": 21.0,
       "team": "Roy\u2019sAngerManagementClass"
     },
     {
@@ -339,8 +339,8 @@
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 20.0,
         "ros_scoring_points": 2.5,
-        "season_results_percentile": 16.7,
-        "season_results_points": 12.5,
+        "season_results_percentile": 21.7,
+        "season_results_points": 16.25,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -352,20 +352,20 @@
       "previous_rank": 14,
       "rank": 14,
       "roster_id": 9,
-      "score": 16.2,
+      "score": 20.0,
       "team": "Lt. Dan\u2019s Marching Band"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 86.7,
-        "market_points": 10.83,
+        "market_percentile": 83.3,
+        "market_points": 10.42,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 26.7,
-        "ros_scoring_points": 3.33,
-        "season_results_percentile": 1.7,
-        "season_results_points": 1.25,
+        "ros_scoring_percentile": 33.3,
+        "ros_scoring_points": 4.17,
+        "season_results_percentile": 0.0,
+        "season_results_points": 0.0,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -377,7 +377,7 @@
       "previous_rank": 15,
       "rank": 15,
       "roster_id": 6,
-      "score": 15.4,
+      "score": 14.6,
       "team": "Megamind"
     },
     {
@@ -389,8 +389,8 @@
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 6.7,
         "ros_scoring_points": 0.83,
-        "season_results_percentile": 5.0,
-        "season_results_points": 3.75,
+        "season_results_percentile": 6.7,
+        "season_results_points": 5.0,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -402,168 +402,168 @@
       "previous_rank": 16,
       "rank": 16,
       "roster_id": 14,
-      "score": 12.1,
+      "score": 13.3,
       "team": "Shoresy"
     }
   ],
   "playoff_odds": [
     {
       "bye": 0.0,
-      "championship": 16.6,
+      "championship": 18.1,
       "division": 0.0,
-      "final": 28.2,
-      "playoff": 94.6,
+      "final": 31.0,
+      "playoff": 96.4,
       "projected_record": "14-0",
       "roster_id": 13,
       "team": "Earl of Lemongrab"
     },
     {
       "bye": 0.0,
-      "championship": 14.3,
+      "championship": 15.4,
       "division": 0.0,
-      "final": 25.7,
-      "playoff": 94.6,
+      "final": 27.0,
+      "playoff": 96.4,
       "projected_record": "14-0",
       "roster_id": 10,
       "team": "Captain Malcolm Reynolds"
     },
     {
       "bye": 0.0,
-      "championship": 10.9,
+      "championship": 6.8,
       "division": 0.0,
-      "final": 22.4,
-      "playoff": 94.6,
-      "projected_record": "14-0",
-      "roster_id": 3,
-      "team": "The Doctor"
-    },
-    {
-      "bye": 0.0,
-      "championship": 9.9,
-      "division": 0.0,
-      "final": 19.7,
-      "playoff": 94.6,
+      "final": 15.0,
+      "playoff": 96.4,
       "projected_record": "14-0",
       "roster_id": 1,
       "team": "Creed Bratton"
     },
     {
       "bye": 0.0,
-      "championship": 11.3,
+      "championship": 12.8,
       "division": 0.0,
-      "final": 24.5,
-      "playoff": 91.1,
-      "projected_record": "14-0",
-      "roster_id": 15,
-      "team": "Planet Vegeta"
-    },
-    {
-      "bye": 0.0,
-      "championship": 11.1,
-      "division": 0.0,
-      "final": 23.9,
-      "playoff": 86.0,
+      "final": 26.6,
+      "playoff": 96.2,
       "projected_record": "14-0",
       "roster_id": 2,
       "team": "JamisonT1994"
     },
     {
       "bye": 0.0,
-      "championship": 15.4,
+      "championship": 11.1,
       "division": 0.0,
-      "final": 29.0,
-      "playoff": 93.6,
+      "final": 23.4,
+      "playoff": 96.4,
+      "projected_record": "14-0",
+      "roster_id": 15,
+      "team": "Planet Vegeta"
+    },
+    {
+      "bye": 0.0,
+      "championship": 13.3,
+      "division": 0.0,
+      "final": 26.5,
+      "playoff": 96.0,
+      "projected_record": "14-0",
+      "roster_id": 3,
+      "team": "The Doctor"
+    },
+    {
+      "bye": 0.0,
+      "championship": 9.3,
+      "division": 0.0,
+      "final": 21.3,
+      "playoff": 93.5,
+      "projected_record": "14-0",
+      "roster_id": 8,
+      "team": "Kenny Powers"
+    },
+    {
+      "bye": 0.0,
+      "championship": 8.8,
+      "division": 0.0,
+      "final": 19.4,
+      "playoff": 78.5,
       "projected_record": "14-0",
       "roster_id": 7,
       "team": "Dexter Morgan"
     },
     {
       "bye": 0.0,
-      "championship": 3.1,
+      "championship": 1.3,
       "division": 0.0,
-      "final": 9.1,
-      "playoff": 68.8,
+      "final": 3.5,
+      "playoff": 24.2,
       "projected_record": "14-0",
       "roster_id": 5,
       "team": "Stay Puft Marshmallow Man"
     },
     {
       "bye": 0.0,
-      "championship": 2.6,
+      "championship": 0.5,
       "division": 0.0,
-      "final": 7.6,
-      "playoff": 42.7,
+      "final": 1.0,
+      "playoff": 4.4,
       "projected_record": "13-1",
-      "roster_id": 8,
-      "team": "Kenny Powers"
-    },
-    {
-      "bye": 0.0,
-      "championship": 0.8,
-      "division": 0.0,
-      "final": 1.7,
-      "playoff": 7.1,
-      "projected_record": "12-2",
       "roster_id": 12,
       "team": "Lord Farquaad"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "9-5",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "10-4",
       "roster_id": 16,
       "team": "Scranton Stranglers"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "8-6",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "9-5",
       "roster_id": 11,
       "team": "Uncle Rico"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "8-6",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "9-5",
       "roster_id": 4,
       "team": "Roy\u2019sAngerManagementClass"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "7-7",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "9-5",
       "roster_id": 9,
       "team": "Lt. Dan\u2019s Marching Band"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "5-9",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "4-10",
       "roster_id": 6,
       "team": "Megamind"
     },
     {
       "bye": 0.0,
-      "championship": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.3,
-      "playoff": 5.4,
-      "projected_record": "6-8",
+      "final": 0.9,
+      "playoff": 3.6,
+      "projected_record": "5-9",
       "roster_id": 14,
       "team": "Shoresy"
     }
@@ -571,15 +571,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "hollywood_beat-playoff-forecast.png",
-      "generated_at": "2026-11-25T00:34:05.170241+00:00",
+      "generated_at": "2026-12-02T13:47:50.946139+00:00",
       "media_type": "image/png",
-      "sha256": "2ad6ddfa2e0fc2a76d35c6f66ed35a6d1b0bd80314f5b556d9430f800fddc59a"
+      "sha256": "6b23069260b867a778b6ba473aa0ee2e1ea0f8bd46ba8ef5d056f8d9c7406b2f"
     },
     "power_rankings": {
       "filename": "hollywood_beat-power-rankings.png",
-      "generated_at": "2026-11-25T00:34:05.170241+00:00",
+      "generated_at": "2026-12-02T13:47:50.946139+00:00",
       "media_type": "image/png",
-      "sha256": "fd1c2815448409f6e9b522312d1710b014648450c14dd9e2b5fe51e295242610"
+      "sha256": "75ae99370ddad86a1e37b33df7c7af1cfc99f937b2ddbe8baa63886803d0f20e"
     }
   },
   "publication_key": "hollywood_beat",
@@ -591,7 +591,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-11-25T00:34:05.170241+00:00",
+    "generated_at": "2026-12-02T13:47:50.946139+00:00",
     "league_id": "1333195168139968512",
     "league_key": "best_characters",
     "lineup_sources": [
@@ -599,8 +599,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 12,
-    "results_through_week": 11,
+    "ranking_week": 13,
+    "results_through_week": 12,
     "season": 2026
   }
 }

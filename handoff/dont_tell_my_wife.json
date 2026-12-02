@@ -9,13 +9,13 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 65.9,
-        "market_points": 8.24,
+        "market_percentile": 63.6,
+        "market_points": 7.95,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 90.9,
         "ros_scoring_points": 11.36,
-        "season_results_percentile": 100.0,
-        "season_results_points": 75.0,
+        "season_results_percentile": 97.7,
+        "season_results_points": 73.3,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -27,7 +27,7 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 8,
-      "score": 94.6,
+      "score": 92.6,
       "team": "Hampton Ogres"
     },
     {
@@ -39,8 +39,8 @@
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 100.0,
         "ros_scoring_points": 12.5,
-        "season_results_percentile": 90.9,
-        "season_results_points": 68.18,
+        "season_results_percentile": 93.2,
+        "season_results_points": 69.89,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -52,20 +52,20 @@
       "previous_rank": 2,
       "rank": 2,
       "roster_id": 7,
-      "score": 88.1,
+      "score": 89.8,
       "team": "Flo Memorial Babes"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 61.4,
-        "market_points": 7.67,
+        "market_percentile": 63.6,
+        "market_points": 7.95,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 81.8,
         "ros_scoring_points": 10.23,
-        "season_results_percentile": 81.8,
-        "season_results_points": 61.36,
+        "season_results_percentile": 69.3,
+        "season_results_points": 51.99,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -77,20 +77,20 @@
       "previous_rank": 3,
       "rank": 3,
       "roster_id": 1,
-      "score": 79.3,
+      "score": 70.2,
       "team": "Rex Memorial Cowboys"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 27.3,
-        "market_points": 3.41,
+        "market_percentile": 25.0,
+        "market_points": 3.12,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 72.7,
         "ros_scoring_points": 9.09,
-        "season_results_percentile": 63.6,
-        "season_results_points": 47.73,
+        "season_results_percentile": 67.0,
+        "season_results_points": 50.28,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -102,20 +102,20 @@
       "previous_rank": 4,
       "rank": 4,
       "roster_id": 4,
-      "score": 60.2,
+      "score": 62.5,
       "team": "Bradford Jellybeans"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 43.2,
-        "market_points": 5.4,
+        "market_percentile": 45.5,
+        "market_points": 5.68,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 54.5,
-        "ros_scoring_points": 6.82,
-        "season_results_percentile": 61.4,
-        "season_results_points": 46.02,
+        "ros_scoring_percentile": 63.6,
+        "ros_scoring_points": 7.95,
+        "season_results_percentile": 64.8,
+        "season_results_points": 48.58,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -123,11 +123,11 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 6,
+      "movement": 0,
+      "previous_rank": 5,
       "rank": 5,
       "roster_id": 9,
-      "score": 58.2,
+      "score": 62.2,
       "team": "Woodland38"
     },
     {
@@ -137,10 +137,10 @@
         "market_percentile": 34.1,
         "market_points": 4.26,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 63.6,
-        "ros_scoring_points": 7.95,
-        "season_results_percentile": 59.1,
-        "season_results_points": 44.32,
+        "ros_scoring_percentile": 54.5,
+        "ros_scoring_points": 6.82,
+        "season_results_percentile": 62.5,
+        "season_results_points": 46.87,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -148,11 +148,11 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 5,
+      "movement": 0,
+      "previous_rank": 6,
       "rank": 6,
       "roster_id": 6,
-      "score": 56.5,
+      "score": 58.0,
       "team": "The #1 Loser"
     },
     {
@@ -162,10 +162,35 @@
         "market_percentile": 65.9,
         "market_points": 8.24,
         "record_guardrail_applied": false,
+        "ros_scoring_percentile": 45.5,
+        "ros_scoring_points": 5.68,
+        "season_results_percentile": 54.5,
+        "season_results_points": 40.91,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.125,
+          "ros_scoring": 0.125,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 7,
+      "rank": 7,
+      "roster_id": 11,
+      "score": 54.8,
+      "team": "Waukesha Memorial Honeys"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 59.1,
+        "market_points": 7.39,
+        "record_guardrail_applied": false,
         "ros_scoring_percentile": 27.3,
         "ros_scoring_points": 3.41,
-        "season_results_percentile": 45.5,
-        "season_results_points": 34.09,
+        "season_results_percentile": 26.1,
+        "season_results_points": 19.6,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -174,11 +199,11 @@
         }
       },
       "movement": 1,
-      "previous_rank": 8,
-      "rank": 7,
-      "roster_id": 11,
-      "score": 45.7,
-      "team": "Waukesha Memorial Honeys"
+      "previous_rank": 9,
+      "rank": 8,
+      "roster_id": 3,
+      "score": 30.4,
+      "team": "Groton Naval Bruhs"
     },
     {
       "components": {
@@ -189,8 +214,8 @@
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 9.1,
         "ros_scoring_points": 1.14,
-        "season_results_percentile": 36.4,
-        "season_results_points": 27.27,
+        "season_results_percentile": 30.7,
+        "season_results_points": 23.01,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -198,24 +223,24 @@
           "season_results": 0.75
         }
       },
-      "movement": 3,
-      "previous_rank": 11,
-      "rank": 8,
+      "movement": -1,
+      "previous_rank": 8,
+      "rank": 9,
       "roster_id": 12,
-      "score": 33.0,
+      "score": 28.7,
       "team": "Newport Highlanders"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 61.4,
-        "market_points": 7.67,
+        "market_percentile": 43.2,
+        "market_points": 5.4,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 18.2,
-        "ros_scoring_points": 2.27,
-        "season_results_percentile": 29.5,
-        "season_results_points": 22.16,
+        "ros_scoring_percentile": 36.4,
+        "ros_scoring_points": 4.55,
+        "season_results_percentile": 19.3,
+        "season_results_points": 14.49,
         "weights": {
           "defense": 0.0,
           "market": 0.125,
@@ -223,12 +248,12 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
-      "previous_rank": 7,
-      "rank": 9,
-      "roster_id": 3,
-      "score": 32.1,
-      "team": "Groton Naval Bruhs"
+      "movement": 0,
+      "previous_rank": 10,
+      "rank": 10,
+      "roster_id": 5,
+      "score": 24.4,
+      "team": "New England Pastries"
     },
     {
       "components": {
@@ -237,8 +262,8 @@
         "market_percentile": 63.6,
         "market_points": 7.95,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 36.4,
-        "ros_scoring_points": 4.55,
+        "ros_scoring_percentile": 18.2,
+        "ros_scoring_points": 2.27,
         "season_results_percentile": 14.8,
         "season_results_points": 11.08,
         "weights": {
@@ -248,37 +273,12 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 9,
-      "rank": 10,
-      "roster_id": 2,
-      "score": 23.6,
-      "team": "Holston Valley Valentines"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 40.9,
-        "market_points": 5.11,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 45.5,
-        "ros_scoring_points": 5.68,
-        "season_results_percentile": 17.0,
-        "season_results_points": 12.78,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.125,
-          "ros_scoring": 0.125,
-          "season_results": 0.75
-        }
-      },
-      "movement": -1,
-      "previous_rank": 10,
+      "movement": 0,
+      "previous_rank": 11,
       "rank": 11,
-      "roster_id": 5,
-      "score": 23.6,
-      "team": "New England Pastries"
+      "roster_id": 2,
+      "score": 21.3,
+      "team": "Holston Valley Valentines"
     },
     {
       "components": {
@@ -308,121 +308,121 @@
   ],
   "playoff_odds": [
     {
-      "bye": 90.9,
-      "championship": 26.3,
+      "bye": 94.0,
+      "championship": 28.0,
       "division": 0.0,
-      "final": 44.7,
-      "playoff": 94.6,
+      "final": 46.1,
+      "playoff": 96.4,
       "projected_record": "11-3",
       "roster_id": 8,
       "team": "Hampton Ogres"
     },
     {
-      "bye": 80.8,
-      "championship": 29.0,
+      "bye": 94.0,
+      "championship": 30.3,
       "division": 0.0,
-      "final": 47.9,
-      "playoff": 94.6,
+      "final": 49.1,
+      "playoff": 96.4,
       "projected_record": "10-4",
       "roster_id": 7,
       "team": "Flo Memorial Babes"
     },
     {
-      "bye": 11.8,
-      "championship": 17.1,
+      "bye": 1.2,
+      "championship": 17.0,
       "division": 0.0,
-      "final": 36.2,
-      "playoff": 94.3,
-      "projected_record": "9-5",
+      "final": 36.6,
+      "playoff": 94.6,
+      "projected_record": "8-6",
       "roster_id": 1,
       "team": "Rex Memorial Cowboys"
     },
     {
-      "bye": 2.1,
-      "championship": 12.5,
+      "bye": 1.2,
+      "championship": 10.6,
       "division": 0.0,
-      "final": 28.7,
-      "playoff": 85.9,
+      "final": 26.5,
+      "playoff": 93.4,
       "projected_record": "8-6",
       "roster_id": 4,
       "team": "Bradford Jellybeans"
     },
     {
-      "bye": 1.8,
-      "championship": 3.8,
+      "bye": 1.2,
+      "championship": 5.2,
       "division": 0.0,
-      "final": 13.0,
-      "playoff": 77.8,
-      "projected_record": "7-7",
+      "final": 16.0,
+      "playoff": 90.9,
+      "projected_record": "8-6",
       "roster_id": 9,
       "team": "Woodland38"
     },
     {
-      "bye": 1.8,
-      "championship": 5.6,
+      "bye": 1.2,
+      "championship": 4.8,
       "division": 0.0,
-      "final": 16.2,
-      "playoff": 88.8,
+      "final": 16.3,
+      "playoff": 89.8,
       "projected_record": "8-6",
       "roster_id": 6,
       "team": "The #1 Loser"
     },
     {
-      "bye": 1.8,
+      "bye": 1.2,
       "championship": 1.2,
       "division": 0.0,
-      "final": 3.4,
-      "playoff": 23.3,
+      "final": 3.5,
+      "playoff": 20.5,
       "projected_record": "7-7",
       "roster_id": 11,
       "team": "Waukesha Memorial Honeys"
     },
     {
-      "bye": 1.8,
-      "championship": 0.9,
+      "bye": 1.2,
+      "championship": 0.6,
       "division": 0.0,
-      "final": 2.1,
-      "playoff": 12.5,
-      "projected_record": "6-8",
-      "roster_id": 12,
-      "team": "Newport Highlanders"
-    },
-    {
-      "bye": 1.8,
-      "championship": 1.0,
-      "division": 0.0,
-      "final": 2.2,
-      "playoff": 10.4,
+      "final": 1.2,
+      "playoff": 3.6,
       "projected_record": "6-8",
       "roster_id": 3,
       "team": "Groton Naval Bruhs"
     },
     {
-      "bye": 1.8,
-      "championship": 0.9,
+      "bye": 1.2,
+      "championship": 0.6,
       "division": 0.0,
-      "final": 1.9,
-      "playoff": 6.4,
-      "projected_record": "5-9",
-      "roster_id": 2,
-      "team": "Holston Valley Valentines"
+      "final": 1.2,
+      "playoff": 3.6,
+      "projected_record": "6-8",
+      "roster_id": 12,
+      "team": "Newport Highlanders"
     },
     {
-      "bye": 1.8,
-      "championship": 0.9,
+      "bye": 1.2,
+      "championship": 0.6,
       "division": 0.0,
-      "final": 1.9,
-      "playoff": 5.9,
+      "final": 1.2,
+      "playoff": 3.6,
       "projected_record": "5-9",
       "roster_id": 5,
       "team": "New England Pastries"
     },
     {
-      "bye": 1.8,
-      "championship": 0.9,
+      "bye": 1.2,
+      "championship": 0.6,
       "division": 0.0,
-      "final": 1.8,
-      "playoff": 5.4,
+      "final": 1.2,
+      "playoff": 3.6,
+      "projected_record": "5-9",
+      "roster_id": 2,
+      "team": "Holston Valley Valentines"
+    },
+    {
+      "bye": 1.2,
+      "championship": 0.6,
+      "division": 0.0,
+      "final": 1.2,
+      "playoff": 3.6,
       "projected_record": "2-12",
       "roster_id": 10,
       "team": "Good Samaritan Senbeis"
@@ -431,15 +431,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "dont_tell_my_wife-playoff-forecast.png",
-      "generated_at": "2026-11-25T00:34:14.633052+00:00",
+      "generated_at": "2026-12-02T13:47:59.603790+00:00",
       "media_type": "image/png",
-      "sha256": "0f1bf3b1028e057c9aaccf0cbc0b3e099eb8b4d968f4ded45d2715a0e0e74176"
+      "sha256": "b9a03a3e83cc5844d0b4dc7c6cc98fbee2e510661dd416d2b4012d105e82f493"
     },
     "power_rankings": {
       "filename": "dont_tell_my_wife-power-rankings.png",
-      "generated_at": "2026-11-25T00:34:14.633052+00:00",
+      "generated_at": "2026-12-02T13:47:59.603790+00:00",
       "media_type": "image/png",
-      "sha256": "5b362c7b3e388b47e35f715b0b965eb9471f033d859fe7f4f412db1053ef75b7"
+      "sha256": "fae4d9bb73320ea447ca57f010c97559e96eefe45978099337ef7f51501a445b"
     }
   },
   "publication_key": "dont_tell_my_wife",
@@ -451,7 +451,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-11-25T00:34:14.633052+00:00",
+    "generated_at": "2026-12-02T13:47:59.603790+00:00",
     "league_id": "1341970851624402944",
     "league_key": "dont_tell_my_wife",
     "lineup_sources": [
@@ -459,8 +459,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 12,
-    "results_through_week": 11,
+    "ranking_week": 13,
+    "results_through_week": 12,
     "season": 2026
   }
 }
