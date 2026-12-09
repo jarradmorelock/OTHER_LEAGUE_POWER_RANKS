@@ -12,10 +12,10 @@
         "market_percentile": 44.4,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 16.67,
-        "season_results_percentile": 97.2,
-        "season_results_points": 72.92,
+        "ros_scoring_percentile": 77.8,
+        "ros_scoring_points": 19.44,
+        "season_results_percentile": 100.0,
+        "season_results_points": 75.0,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -27,8 +27,33 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 8,
-      "score": 89.6,
+      "score": 94.4,
       "team": "Turd Ferguson"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 25.0,
+        "market_points": 0.0,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 88.9,
+        "ros_scoring_points": 22.22,
+        "season_results_percentile": 77.8,
+        "season_results_points": 58.33,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.0,
+          "ros_scoring": 0.25,
+          "season_results": 0.75
+        }
+      },
+      "movement": 3,
+      "previous_rank": 5,
+      "rank": 2,
+      "roster_id": 4,
+      "score": 80.6,
+      "team": "Rhinestone Cowboy"
     },
     {
       "components": {
@@ -37,35 +62,10 @@
         "market_percentile": 97.2,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 100.0,
-        "ros_scoring_points": 25.0,
-        "season_results_percentile": 69.4,
-        "season_results_points": 52.08,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.0,
-          "ros_scoring": 0.25,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 3,
-      "rank": 2,
-      "roster_id": 10,
-      "score": 77.1,
-      "team": "tec3984740"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 72.2,
-        "market_points": 0.0,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 11.1,
-        "ros_scoring_points": 2.78,
-        "season_results_percentile": 83.3,
-        "season_results_points": 62.5,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 16.67,
+        "season_results_percentile": 73.6,
+        "season_results_points": 55.21,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -76,46 +76,21 @@
       "movement": -1,
       "previous_rank": 2,
       "rank": 3,
-      "roster_id": 1,
-      "score": 65.3,
-      "team": "Wookie of the Year"
+      "roster_id": 10,
+      "score": 71.9,
+      "team": "tec3984740"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 8.3,
+        "market_percentile": 77.8,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 44.4,
         "ros_scoring_points": 11.11,
-        "season_results_percentile": 69.4,
-        "season_results_points": 52.08,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.0,
-          "ros_scoring": 0.25,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 5,
-      "rank": 4,
-      "roster_id": 4,
-      "score": 63.2,
-      "team": "Rhinestone Cowboy"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 50.0,
-        "market_points": 0.0,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 77.8,
-        "ros_scoring_points": 19.44,
-        "season_results_percentile": 58.3,
-        "season_results_points": 43.75,
+        "season_results_percentile": 68.1,
+        "season_results_points": 51.04,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -124,17 +99,17 @@
         }
       },
       "movement": -1,
-      "previous_rank": 4,
-      "rank": 5,
-      "roster_id": 2,
-      "score": 63.2,
-      "team": "Thats what cheese said"
+      "previous_rank": 3,
+      "rank": 4,
+      "roster_id": 1,
+      "score": 62.2,
+      "team": "Wookie of the Year"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 38.9,
+        "market_percentile": 50.0,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 55.6,
@@ -148,11 +123,36 @@
           "season_results": 0.75
         }
       },
+      "movement": -1,
+      "previous_rank": 4,
+      "rank": 5,
+      "roster_id": 2,
+      "score": 55.6,
+      "team": "Thats what cheese said"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 44.4,
+        "market_points": 0.0,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 33.3,
+        "ros_scoring_points": 8.33,
+        "season_results_percentile": 58.3,
+        "season_results_points": 43.75,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.0,
+          "ros_scoring": 0.25,
+          "season_results": 0.75
+        }
+      },
       "movement": 0,
       "previous_rank": 6,
       "rank": 6,
       "roster_id": 3,
-      "score": 55.6,
+      "score": 52.1,
       "team": "Ope I Did it Again"
     },
     {
@@ -162,10 +162,10 @@
         "market_percentile": 91.7,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 88.9,
-        "ros_scoring_points": 22.22,
-        "season_results_percentile": 26.4,
-        "season_results_points": 19.79,
+        "ros_scoring_percentile": 100.0,
+        "ros_scoring_points": 25.0,
+        "season_results_percentile": 30.6,
+        "season_results_points": 22.92,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -177,20 +177,20 @@
       "previous_rank": 7,
       "rank": 7,
       "roster_id": 9,
-      "score": 42.0,
+      "score": 47.9,
       "team": "ShawnCarter81"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 44.4,
+        "market_percentile": 11.1,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 33.3,
-        "ros_scoring_points": 8.33,
-        "season_results_percentile": 29.2,
-        "season_results_points": 21.88,
+        "ros_scoring_percentile": 11.1,
+        "ros_scoring_points": 2.78,
+        "season_results_percentile": 20.8,
+        "season_results_points": 15.62,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -202,20 +202,20 @@
       "previous_rank": 8,
       "rank": 8,
       "roster_id": 5,
-      "score": 30.2,
+      "score": 18.4,
       "team": "BestLilfantasyTeamInTX"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 50.0,
+        "market_percentile": 58.3,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 22.2,
         "ros_scoring_points": 5.56,
-        "season_results_percentile": 11.1,
-        "season_results_points": 8.33,
+        "season_results_percentile": 15.3,
+        "season_results_points": 11.46,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -227,14 +227,14 @@
       "previous_rank": 9,
       "rank": 9,
       "roster_id": 6,
-      "score": 13.9,
+      "score": 17.0,
       "team": "Steel Magnolias"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 2.8,
+        "market_percentile": 0.0,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 0.0,
@@ -258,101 +258,101 @@
   ],
   "playoff_odds": [
     {
-      "bye": 94.3,
-      "championship": 31.1,
+      "bye": 97.1,
+      "championship": 24.4,
       "division": 0.0,
-      "final": 62.9,
-      "playoff": 97.1,
+      "final": 48.0,
+      "playoff": 98.6,
       "projected_record": "14-0",
       "roster_id": 8,
       "team": "Turd Ferguson"
     },
     {
-      "bye": 33.9,
-      "championship": 25.5,
+      "bye": 97.1,
+      "championship": 27.0,
       "division": 0.0,
-      "final": 42.8,
-      "playoff": 97.1,
-      "projected_record": "14-0",
-      "roster_id": 10,
-      "team": "tec3984740"
-    },
-    {
-      "bye": 43.0,
-      "championship": 2.2,
-      "division": 0.0,
-      "final": 9.7,
-      "playoff": 97.1,
-      "projected_record": "14-0",
-      "roster_id": 1,
-      "team": "Wookie of the Year"
-    },
-    {
-      "bye": 20.3,
-      "championship": 8.9,
-      "division": 0.0,
-      "final": 23.2,
-      "playoff": 97.1,
+      "final": 49.9,
+      "playoff": 98.6,
       "projected_record": "14-0",
       "roster_id": 4,
       "team": "Rhinestone Cowboy"
     },
     {
-      "bye": 1.4,
-      "championship": 16.1,
+      "bye": 0.7,
+      "championship": 13.9,
       "division": 0.0,
-      "final": 29.6,
-      "playoff": 97.1,
-      "projected_record": "13-1",
+      "final": 28.0,
+      "playoff": 98.6,
+      "projected_record": "14-0",
+      "roster_id": 10,
+      "team": "tec3984740"
+    },
+    {
+      "bye": 0.7,
+      "championship": 11.8,
+      "division": 0.0,
+      "final": 24.5,
+      "playoff": 98.6,
+      "projected_record": "14-0",
+      "roster_id": 1,
+      "team": "Wookie of the Year"
+    },
+    {
+      "bye": 0.7,
+      "championship": 14.9,
+      "division": 0.0,
+      "final": 30.5,
+      "playoff": 98.6,
+      "projected_record": "12-2",
       "roster_id": 2,
       "team": "Thats what cheese said"
     },
     {
-      "bye": 1.4,
-      "championship": 13.3,
+      "bye": 0.7,
+      "championship": 6.5,
       "division": 0.0,
-      "final": 26.0,
-      "playoff": 97.1,
+      "final": 16.3,
+      "playoff": 98.6,
       "projected_record": "14-0",
       "roster_id": 3,
       "team": "Ope I Did it Again"
     },
     {
-      "bye": 1.4,
-      "championship": 0.7,
+      "bye": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.4,
-      "playoff": 4.3,
-      "projected_record": "10-4",
+      "final": 0.7,
+      "playoff": 2.1,
+      "projected_record": "11-3",
       "roster_id": 9,
       "team": "ShawnCarter81"
     },
     {
-      "bye": 1.4,
-      "championship": 0.7,
+      "bye": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.4,
-      "playoff": 4.3,
-      "projected_record": "10-4",
+      "final": 0.7,
+      "playoff": 2.1,
+      "projected_record": "9-5",
       "roster_id": 5,
       "team": "BestLilfantasyTeamInTX"
     },
     {
-      "bye": 1.4,
-      "championship": 0.7,
+      "bye": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.4,
-      "playoff": 4.3,
-      "projected_record": "7-7",
+      "final": 0.7,
+      "playoff": 2.1,
+      "projected_record": "9-5",
       "roster_id": 6,
       "team": "Steel Magnolias"
     },
     {
-      "bye": 1.4,
-      "championship": 0.7,
+      "bye": 0.7,
+      "championship": 0.4,
       "division": 0.0,
-      "final": 1.4,
-      "playoff": 4.3,
+      "final": 0.7,
+      "playoff": 2.1,
       "projected_record": "4-10",
       "roster_id": 7,
       "team": "De'Vont Stop Believin"
@@ -361,15 +361,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "the_stampede-playoff-forecast.png",
-      "generated_at": "2026-12-02T13:47:46.679989+00:00",
+      "generated_at": "2026-12-09T01:47:15.278642+00:00",
       "media_type": "image/png",
-      "sha256": "f90331c2475be3f638525919cec70e27c23caa2865b4fce18ca1038ba7ede0d3"
+      "sha256": "cc73855389af83278531213fc7d8dfed712ed66c0081691d5ab4da83103a82bd"
     },
     "power_rankings": {
       "filename": "the_stampede-power-rankings.png",
-      "generated_at": "2026-12-02T13:47:46.679989+00:00",
+      "generated_at": "2026-12-09T01:47:15.278642+00:00",
       "media_type": "image/png",
-      "sha256": "dd070f58546f44989448e1871be426b5f4f093df87585cc6ba3346fbc1bbe111"
+      "sha256": "a2d7a64da2cc3b89100ab358bfc39cbbd2bfa6bfb7851e3cdcee35175ec4cd86"
     }
   },
   "publication_key": "the_stampede",
@@ -381,7 +381,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-12-02T13:47:46.679989+00:00",
+    "generated_at": "2026-12-09T01:47:15.278642+00:00",
     "league_id": "1314710193413554176",
     "league_key": "nine_to_five",
     "lineup_sources": [
@@ -389,8 +389,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 13,
-    "results_through_week": 12,
+    "ranking_week": 14,
+    "results_through_week": 13,
     "season": 2026
   }
 }
