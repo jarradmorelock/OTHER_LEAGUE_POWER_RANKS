@@ -14,8 +14,8 @@
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 88.9,
         "ros_scoring_points": 22.22,
-        "season_results_percentile": 97.2,
-        "season_results_points": 72.92,
+        "season_results_percentile": 100.0,
+        "season_results_points": 75.0,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -27,7 +27,7 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 6,
-      "score": 95.1,
+      "score": 97.2,
       "team": "Njigbas in Paris"
     },
     {
@@ -37,10 +37,10 @@
         "market_percentile": 63.9,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 77.8,
-        "ros_scoring_points": 19.44,
-        "season_results_percentile": 86.1,
-        "season_results_points": 64.58,
+        "ros_scoring_percentile": 66.7,
+        "ros_scoring_points": 16.67,
+        "season_results_percentile": 88.9,
+        "season_results_points": 66.67,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -52,7 +52,7 @@
       "previous_rank": 2,
       "rank": 2,
       "roster_id": 1,
-      "score": 84.0,
+      "score": 83.3,
       "team": "Gibbs Me Head"
     },
     {
@@ -62,10 +62,10 @@
         "market_percentile": 30.6,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 55.6,
-        "ros_scoring_points": 13.89,
-        "season_results_percentile": 83.3,
-        "season_results_points": 62.5,
+        "ros_scoring_percentile": 77.8,
+        "ros_scoring_points": 19.44,
+        "season_results_percentile": 77.8,
+        "season_results_points": 58.33,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -77,20 +77,20 @@
       "previous_rank": 3,
       "rank": 3,
       "roster_id": 7,
-      "score": 76.4,
+      "score": 77.8,
       "team": "Inches matter"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 47.2,
+        "market_percentile": 38.9,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 100.0,
         "ros_scoring_points": 25.0,
-        "season_results_percentile": 59.7,
-        "season_results_points": 44.79,
+        "season_results_percentile": 61.1,
+        "season_results_points": 45.83,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -102,20 +102,20 @@
       "previous_rank": 4,
       "rank": 4,
       "roster_id": 5,
-      "score": 69.8,
+      "score": 70.8,
       "team": "The chase show"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 55.6,
+        "market_percentile": 100.0,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 44.4,
-        "ros_scoring_points": 11.11,
-        "season_results_percentile": 54.2,
-        "season_results_points": 40.62,
+        "ros_scoring_percentile": 55.6,
+        "ros_scoring_points": 13.89,
+        "season_results_percentile": 43.1,
+        "season_results_points": 32.29,
         "weights": {
           "defense": 0.0,
           "market": 0.0,
@@ -126,44 +126,19 @@
       "movement": 1,
       "previous_rank": 6,
       "rank": 5,
-      "roster_id": 4,
-      "score": 51.7,
-      "team": "Stribling my lovehand"
-    },
-    {
-      "components": {
-        "defense_percentile": 0.0,
-        "defense_points": 0.0,
-        "market_percentile": 100.0,
-        "market_points": 0.0,
-        "record_guardrail_applied": false,
-        "ros_scoring_percentile": 66.7,
-        "ros_scoring_points": 16.67,
-        "season_results_percentile": 36.1,
-        "season_results_points": 27.08,
-        "weights": {
-          "defense": 0.0,
-          "market": 0.0,
-          "ros_scoring": 0.25,
-          "season_results": 0.75
-        }
-      },
-      "movement": 1,
-      "previous_rank": 7,
-      "rank": 6,
       "roster_id": 2,
-      "score": 43.7,
+      "score": 46.2,
       "team": "The Garrett Gatsby"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 44.4,
+        "market_percentile": 55.6,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 11.1,
-        "ros_scoring_points": 2.78,
+        "ros_scoring_percentile": 33.3,
+        "ros_scoring_points": 8.33,
         "season_results_percentile": 50.0,
         "season_results_points": 37.5,
         "weights": {
@@ -173,11 +148,36 @@
           "season_results": 0.75
         }
       },
-      "movement": -2,
+      "movement": -1,
       "previous_rank": 5,
+      "rank": 6,
+      "roster_id": 4,
+      "score": 45.8,
+      "team": "Stribling my lovehand"
+    },
+    {
+      "components": {
+        "defense_percentile": 0.0,
+        "defense_points": 0.0,
+        "market_percentile": 52.8,
+        "market_points": 0.0,
+        "record_guardrail_applied": false,
+        "ros_scoring_percentile": 44.4,
+        "ros_scoring_points": 11.11,
+        "season_results_percentile": 45.8,
+        "season_results_points": 34.38,
+        "weights": {
+          "defense": 0.0,
+          "market": 0.0,
+          "ros_scoring": 0.25,
+          "season_results": 0.75
+        }
+      },
+      "movement": 0,
+      "previous_rank": 7,
       "rank": 7,
       "roster_id": 10,
-      "score": 40.3,
+      "score": 45.5,
       "team": "Parade of Horribles"
     },
     {
@@ -212,8 +212,8 @@
         "market_percentile": 11.1,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 22.2,
-        "ros_scoring_points": 5.56,
+        "ros_scoring_percentile": 11.1,
+        "ros_scoring_points": 2.78,
         "season_results_percentile": 11.1,
         "season_results_points": 8.33,
         "weights": {
@@ -227,7 +227,7 @@
       "previous_rank": 9,
       "rank": 9,
       "roster_id": 8,
-      "score": 13.9,
+      "score": 11.1,
       "team": "GT397"
     },
     {
@@ -237,8 +237,8 @@
         "market_percentile": 66.7,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 33.3,
-        "ros_scoring_points": 8.33,
+        "ros_scoring_percentile": 22.2,
+        "ros_scoring_points": 5.56,
         "season_results_percentile": 0.0,
         "season_results_points": 0.0,
         "weights": {
@@ -252,108 +252,108 @@
       "previous_rank": 10,
       "rank": 10,
       "roster_id": 3,
-      "score": 8.3,
+      "score": 5.6,
       "team": "Unsolicited Nix Pics"
     }
   ],
   "playoff_odds": [
     {
-      "bye": 97.1,
-      "championship": 28.9,
+      "bye": 0.0,
+      "championship": 29.1,
       "division": 0.0,
-      "final": 50.5,
-      "playoff": 98.6,
+      "final": 29.1,
+      "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 6,
       "team": "Njigbas in Paris"
     },
     {
-      "bye": 97.1,
-      "championship": 25.4,
+      "bye": 0.0,
+      "championship": 20.2,
       "division": 0.0,
-      "final": 47.4,
-      "playoff": 98.6,
+      "final": 20.2,
+      "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 1,
       "team": "Gibbs Me Head"
     },
     {
-      "bye": 0.7,
-      "championship": 11.7,
+      "bye": 0.0,
+      "championship": 21.1,
       "division": 0.0,
-      "final": 27.1,
-      "playoff": 98.6,
+      "final": 21.1,
+      "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 7,
       "team": "Inches matter"
     },
     {
-      "bye": 0.7,
-      "championship": 26.1,
+      "bye": 0.0,
+      "championship": 29.7,
       "division": 0.0,
-      "final": 48.6,
-      "playoff": 98.6,
+      "final": 29.7,
+      "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 5,
       "team": "The chase show"
     },
     {
-      "bye": 0.7,
-      "championship": 5.6,
+      "bye": 0.0,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 18.2,
-      "playoff": 98.6,
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "13-1",
+      "roster_id": 2,
+      "team": "The Garrett Gatsby"
+    },
+    {
+      "bye": 0.0,
+      "championship": 0.0,
+      "division": 0.0,
+      "final": 0.0,
+      "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 4,
       "team": "Stribling my lovehand"
     },
     {
-      "bye": 0.7,
-      "championship": 0.4,
+      "bye": 0.0,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 0.7,
-      "playoff": 2.1,
-      "projected_record": "11-3",
-      "roster_id": 2,
-      "team": "The Garrett Gatsby"
-    },
-    {
-      "bye": 0.7,
-      "championship": 1.0,
-      "division": 0.0,
-      "final": 5.3,
-      "playoff": 98.6,
+      "final": 0.0,
+      "playoff": 100.0,
       "projected_record": "13-1",
       "roster_id": 10,
       "team": "Parade of Horribles"
     },
     {
-      "bye": 0.7,
-      "championship": 0.4,
+      "bye": 0.0,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 0.7,
-      "playoff": 2.1,
-      "projected_record": "9-5",
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "10-4",
       "roster_id": 9,
       "team": "Delta Stream"
     },
     {
-      "bye": 0.7,
-      "championship": 0.4,
+      "bye": 0.0,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 0.7,
-      "playoff": 2.1,
-      "projected_record": "7-7",
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "9-5",
       "roster_id": 8,
       "team": "GT397"
     },
     {
-      "bye": 0.7,
-      "championship": 0.4,
+      "bye": 0.0,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 0.7,
-      "playoff": 2.1,
-      "projected_record": "6-8",
+      "final": 0.0,
+      "playoff": 0.0,
+      "projected_record": "5-9",
       "roster_id": 3,
       "team": "Unsolicited Nix Pics"
     }
@@ -361,15 +361,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "ballad_crier-playoff-forecast.png",
-      "generated_at": "2026-12-09T01:47:11.110266+00:00",
+      "generated_at": "2026-12-16T07:40:42.762842+00:00",
       "media_type": "image/png",
-      "sha256": "24ce0b3e9cb332fcf62070f67b214756130fa49cd8fb543510e257e96f9d7bc2"
+      "sha256": "bf986a98b27f216b1a10fb1cca0144166f24ac3cf2697a314165ab44ee740243"
     },
     "power_rankings": {
       "filename": "ballad_crier-power-rankings.png",
-      "generated_at": "2026-12-09T01:47:11.110266+00:00",
+      "generated_at": "2026-12-16T07:40:42.762842+00:00",
       "media_type": "image/png",
-      "sha256": "59645caaaec20e7b3ba83aab306834a66fdbfaeac03be5b82a366e7b2ee7c121"
+      "sha256": "5674ee5adb56132baf33e5711ce144f0f19ab86a604ae405dc97eda066eb2bbc"
     }
   },
   "publication_key": "ballad_crier",
@@ -381,7 +381,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-12-09T01:47:11.110266+00:00",
+    "generated_at": "2026-12-16T07:40:42.762842+00:00",
     "league_id": "1391793948728492032",
     "league_key": "broken_hearts",
     "lineup_sources": [
@@ -389,8 +389,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 14,
-    "results_through_week": 13,
+    "ranking_week": 15,
+    "results_through_week": 14,
     "season": 2026
   }
 }
