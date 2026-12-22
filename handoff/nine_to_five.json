@@ -9,11 +9,11 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 44.4,
+        "market_percentile": 41.7,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 77.8,
-        "ros_scoring_points": 19.44,
+        "ros_scoring_percentile": 88.9,
+        "ros_scoring_points": 22.22,
         "season_results_percentile": 100.0,
         "season_results_points": 75.0,
         "weights": {
@@ -27,7 +27,7 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 8,
-      "score": 94.4,
+      "score": 97.2,
       "team": "Turd Ferguson"
     },
     {
@@ -37,8 +37,8 @@
         "market_percentile": 97.2,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 88.9,
-        "ros_scoring_points": 22.22,
+        "ros_scoring_percentile": 77.8,
+        "ros_scoring_points": 19.44,
         "season_results_percentile": 77.8,
         "season_results_points": 58.33,
         "weights": {
@@ -48,18 +48,18 @@
           "season_results": 0.75
         }
       },
-      "movement": 1,
-      "previous_rank": 3,
+      "movement": 0,
+      "previous_rank": 2,
       "rank": 2,
       "roster_id": 10,
-      "score": 80.6,
+      "score": 77.8,
       "team": "tec3984740"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 25.0,
+        "market_percentile": 27.8,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 66.7,
@@ -73,8 +73,8 @@
           "season_results": 0.75
         }
       },
-      "movement": -1,
-      "previous_rank": 2,
+      "movement": 0,
+      "previous_rank": 3,
       "rank": 3,
       "roster_id": 4,
       "score": 77.1,
@@ -87,8 +87,8 @@
         "market_percentile": 77.8,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 55.6,
-        "ros_scoring_points": 13.89,
+        "ros_scoring_percentile": 44.4,
+        "ros_scoring_points": 11.11,
         "season_results_percentile": 61.1,
         "season_results_points": 45.83,
         "weights": {
@@ -102,18 +102,18 @@
       "previous_rank": 4,
       "rank": 4,
       "roster_id": 1,
-      "score": 59.7,
+      "score": 56.9,
       "team": "Wookie of the Year"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 47.2,
+        "market_percentile": 58.3,
         "market_points": 0.0,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 44.4,
-        "ros_scoring_points": 11.11,
+        "ros_scoring_percentile": 55.6,
+        "ros_scoring_points": 13.89,
         "season_results_percentile": 55.6,
         "season_results_points": 41.67,
         "weights": {
@@ -127,14 +127,14 @@
       "previous_rank": 5,
       "rank": 5,
       "roster_id": 2,
-      "score": 52.8,
+      "score": 55.6,
       "team": "Thats what cheese said"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 50.0,
+        "market_percentile": 47.2,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 33.3,
@@ -209,7 +209,7 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 55.6,
+        "market_percentile": 47.2,
         "market_points": 0.0,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 22.2,
@@ -259,9 +259,9 @@
   "playoff_odds": [
     {
       "bye": 0.0,
-      "championship": 26.6,
+      "championship": 26.7,
       "division": 0.0,
-      "final": 26.6,
+      "final": 26.7,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 8,
@@ -269,9 +269,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 27.4,
+      "championship": 26.8,
       "division": 0.0,
-      "final": 27.4,
+      "final": 26.8,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 10,
@@ -279,9 +279,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 28.9,
+      "championship": 25.5,
       "division": 0.0,
-      "final": 28.9,
+      "final": 25.5,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 4,
@@ -289,9 +289,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 17.1,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 17.1,
+      "final": 0.0,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 1,
@@ -299,9 +299,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 0.0,
+      "championship": 21.1,
       "division": 0.0,
-      "final": 0.0,
+      "final": 21.1,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 2,
@@ -361,15 +361,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "the_stampede-playoff-forecast.png",
-      "generated_at": "2026-12-16T07:40:50.752190+00:00",
+      "generated_at": "2026-12-22T21:23:54.845023+00:00",
       "media_type": "image/png",
-      "sha256": "bd9c98120f84d25d56f60429eeb7d62e7460932f00f6fd2c9e58a6b692f5fdca"
+      "sha256": "3bc2f37edc35b2a1fc02b822d56dbd9a4c53c85b38aa67b50d8f29207e856ffc"
     },
     "power_rankings": {
       "filename": "the_stampede-power-rankings.png",
-      "generated_at": "2026-12-16T07:40:50.752190+00:00",
+      "generated_at": "2026-12-22T21:23:54.845023+00:00",
       "media_type": "image/png",
-      "sha256": "bed1d7ecee963eef841cbbea640b03410d9f4629896e8e2c3d7f2d43c54b5ce3"
+      "sha256": "d817b1f817514a63a1ee50739feec1407fc74a1c1685d3fb3db507af266aaa19"
     }
   },
   "publication_key": "the_stampede",
@@ -381,7 +381,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-12-16T07:40:50.752190+00:00",
+    "generated_at": "2026-12-22T21:23:54.845023+00:00",
     "league_id": "1314710193413554176",
     "league_key": "nine_to_five",
     "lineup_sources": [
@@ -389,8 +389,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 15,
-    "results_through_week": 14,
+    "ranking_week": 16,
+    "results_through_week": 15,
     "season": 2026
   }
 }

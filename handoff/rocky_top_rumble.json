@@ -9,8 +9,8 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 73.0,
-        "market_points": 3.65,
+        "market_percentile": 72.0,
+        "market_points": 3.6,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 100.0,
         "ros_scoring_points": 20.0,
@@ -27,7 +27,7 @@
       "previous_rank": 1,
       "rank": 1,
       "roster_id": 2,
-      "score": 98.7,
+      "score": 98.6,
       "team": "BenONe"
     },
     {
@@ -59,8 +59,8 @@
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 60.0,
-        "market_points": 3.0,
+        "market_percentile": 62.0,
+        "market_points": 3.1,
         "record_guardrail_applied": false,
         "ros_scoring_percentile": 60.0,
         "ros_scoring_points": 12.0,
@@ -77,18 +77,18 @@
       "previous_rank": 3,
       "rank": 3,
       "roster_id": 4,
-      "score": 60.0,
+      "score": 60.1,
       "team": "Ctrl+Alt+Elite"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 22.0,
-        "market_points": 1.1,
+        "market_percentile": 38.0,
+        "market_points": 1.9,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 20.0,
-        "ros_scoring_points": 4.0,
+        "ros_scoring_percentile": 40.0,
+        "ros_scoring_points": 8.0,
         "season_results_percentile": 35.0,
         "season_results_points": 26.25,
         "weights": {
@@ -102,18 +102,18 @@
       "previous_rank": 4,
       "rank": 4,
       "roster_id": 5,
-      "score": 31.4,
+      "score": 36.1,
       "team": "GymDandys"
     },
     {
       "components": {
         "defense_percentile": 0.0,
         "defense_points": 0.0,
-        "market_percentile": 44.0,
-        "market_points": 2.2,
+        "market_percentile": 27.0,
+        "market_points": 1.35,
         "record_guardrail_applied": false,
-        "ros_scoring_percentile": 40.0,
-        "ros_scoring_points": 8.0,
+        "ros_scoring_percentile": 20.0,
+        "ros_scoring_points": 4.0,
         "season_results_percentile": 17.5,
         "season_results_points": 13.12,
         "weights": {
@@ -127,7 +127,7 @@
       "previous_rank": 5,
       "rank": 5,
       "roster_id": 6,
-      "score": 23.3,
+      "score": 18.5,
       "team": "Takeoffs & Touchdowns"
     },
     {
@@ -159,9 +159,9 @@
   "playoff_odds": [
     {
       "bye": 0.0,
-      "championship": 32.2,
+      "championship": 31.6,
       "division": 0.0,
-      "final": 32.2,
+      "final": 31.6,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 2,
@@ -169,9 +169,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 31.7,
+      "championship": 29.1,
       "division": 0.0,
-      "final": 31.7,
+      "final": 29.1,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 1,
@@ -179,9 +179,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 23.1,
+      "championship": 30.6,
       "division": 0.0,
-      "final": 23.1,
+      "final": 30.6,
       "playoff": 100.0,
       "projected_record": "14-0",
       "roster_id": 4,
@@ -189,9 +189,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 0.0,
+      "championship": 8.7,
       "division": 0.0,
-      "final": 0.0,
+      "final": 8.7,
       "playoff": 100.0,
       "projected_record": "9-5",
       "roster_id": 5,
@@ -199,9 +199,9 @@
     },
     {
       "bye": 0.0,
-      "championship": 12.9,
+      "championship": 0.0,
       "division": 0.0,
-      "final": 12.9,
+      "final": 0.0,
       "playoff": 100.0,
       "projected_record": "6-8",
       "roster_id": 6,
@@ -221,15 +221,15 @@
   "publication_assets": {
     "playoff_forecast": {
       "filename": "volunteer_voice-playoff-forecast.png",
-      "generated_at": "2026-12-16T07:40:46.985969+00:00",
+      "generated_at": "2026-12-22T21:23:52.606850+00:00",
       "media_type": "image/png",
-      "sha256": "3f9a3acaf7e3bcae921a892ae2c52a7da8b545c0e81b146d0bc67f00c0f64002"
+      "sha256": "481d0aab78cee7f4e8d953dd5b947f634ad436da9dc320494ccce65125c069ef"
     },
     "power_rankings": {
       "filename": "volunteer_voice-power-rankings.png",
-      "generated_at": "2026-12-16T07:40:46.985969+00:00",
+      "generated_at": "2026-12-22T21:23:52.606850+00:00",
       "media_type": "image/png",
-      "sha256": "a93179b6ed8575a2d8d06312c0d455276fca6845e12cc6cd8077ce38bbfd3597"
+      "sha256": "74c29622df4985c51c32c031dae7f20bbd92e86357ff8470b41029cf1cbad422"
     }
   },
   "publication_key": "volunteer_voice",
@@ -242,7 +242,7 @@
       "DynastyProcess",
       "DynastySuperflex"
     ],
-    "generated_at": "2026-12-16T07:40:46.985969+00:00",
+    "generated_at": "2026-12-22T21:23:52.606850+00:00",
     "league_id": "1314710277232553984",
     "league_key": "rocky_top_rumble",
     "lineup_sources": [
@@ -250,8 +250,8 @@
     ],
     "model_version": "cross-league-record-v2",
     "producer": "OTHER_LEAGUE_POWER_RANKS",
-    "ranking_week": 15,
-    "results_through_week": 14,
+    "ranking_week": 16,
+    "results_through_week": 15,
     "season": 2026
   }
 }
